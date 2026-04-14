@@ -45,3 +45,7 @@ dependencies {
     // 🟢 Required for Google Sign-In
     implementation("com.google.android.gms:play-services-auth:20.7.0")
 }
+
+tasks.named("preBuild") {
+    dependsOn(rootProject.tasks.named("startApi"))
+}
